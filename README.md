@@ -2,7 +2,7 @@
 
 An interactive web map of ten places in Yogyakarta that hold personal meaning to me, from the stations I travel through to the heritage sites that shaped my view of the city. Click any marker to see a photo, a short story, and its coordinates.
 
-**Live map:** LIVE_URL
+**Live map:** https://satriabagushadiwijaya-cmd.github.io/webmap-memorable-places-yogyakarta/
 
 ![Preview](preview.png)
 
@@ -17,13 +17,11 @@ An interactive web map of ten places in Yogyakarta that hold personal meaning to
 QGIS · qgis2web · OpenLayers · HTML/CSS/JavaScript · GitHub Pages
 
 ## Project structure
-```
-index.html          main page
-layers/             GeoJSON data for each layer
-styles/             layer symbology and legend images
-resources/          OpenLayers, qgis2web scripts and the custom theme (custom-theme.css)
-images/             place photos used in the popups
-```
+- `index.html` main page
+- `Tempat_berkesan_3.js`, `layers.js` and the other layer files: GeoJSON data and layer setup
+- `theme_*_style.js`, `legend/`: symbology and legend images
+- `custom-theme.css`: custom theme for the header, controls and place-card popups
+- `*.jpg`: place photos shown in the popups
 
 ## Context
 Built as part of the Cartographic Visualization practicum, Department of Geodetic Engineering, Universitas Gadjah Mada.

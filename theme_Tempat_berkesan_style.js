@@ -30,7 +30,7 @@ var style_Tempat_berkesan_3 = function(feature, resolution){
                   anchorXUnits: "pixels",
                   anchorYUnits: "pixels",
                   rotation: 0.0,
-                  src: "styles/theme_pin.svg"
+                  src: "theme_pin.svg"
             }),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
